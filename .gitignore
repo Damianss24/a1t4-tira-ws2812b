@@ -1,0 +1,11 @@
+# PlatformIO: artefactos de compilacion y librerias descargadas
+.pio/
+
+# VS Code
+.vscode/
+
+# Binarios generados
+*.elf
+*.bin
+*.hex
+*.o
